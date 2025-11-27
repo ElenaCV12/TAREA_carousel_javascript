@@ -1,0 +1,47 @@
+@media screen and (max-width: 900px) {
+    #principal {
+        flex-direction: column; 
+        text-align: center;
+    }
+
+    .izq {
+        width: 100%;
+        margin-bottom: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .texto {
+        text-align: center; 
+        max-width: 80%; 
+        margin: 0 auto 30px auto;
+    }
+
+    .flechas {
+        text-align: center;
+    }
+
+    #carousel {
+        width: 100%;
+    }
+
+    .slide {
+        min-width: 50%; 
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .texto h1 {
+        font-size: 30px;
+    }
+
+    .texto {
+        max-width: 100%;
+    }
+
+    .slide {
+        min-width: 100%; 
+    }
+}

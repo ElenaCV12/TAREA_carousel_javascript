@@ -1,0 +1,127 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Monserrat', sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333;
+    padding-top: 50px;
+}
+
+.ancho{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.centrar {
+    text-align: center;
+}
+
+#principal{
+    width: 70%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.izq {
+    width: 30%;
+}
+
+.texto{
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.texto h1{
+    font-size: 40px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    
+}
+
+.texto h2{
+    font-size: 20px;
+    color:#2030A5;
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.texto p{
+    font-size: 18px;
+}
+
+.flechas{
+    width: 100%;
+    text-align: right;
+}
+
+.flechita{
+    display: inline-block;
+    text-decoration: none;
+    background-color: #FADE00;
+    color: black;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    cursor: pointer;
+    border: 3px black solid;
+    margin-right: 10px;
+    transition: background 0.3s;
+}
+
+
+#carousel {
+    width: 60%;
+    position: relative;
+}
+
+#slide-container {
+    display: flex;
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    gap: 0; /* Sin espacio extra para que ocupen todo el ancho */
+    scrollbar-width: none;
+}
+#slide-container::-webkit-scrollbar {
+    display: none;
+}
+
+.slide {
+    min-width: 33%;
+    scroll-snap-align: start;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.slide figure {
+    width: 100%;
+    margin: 0;
+}
+
+.slide img {
+    width: 100%;
+    display: block;
+}
+
+.slide h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #000;
+    font-weight: bold;
+}
+
+.slide p {
+    font-size: 14px;
+    color: #777;
+    font-weight: normal;
+}
